@@ -1,6 +1,4 @@
-<a href="https://mayven.computer">
-  <img width="2400" height="1260" alt="Mayven's little internet village" src="https://github.com/user-attachments/assets/038b346f-2369-49c7-bdf4-c523556047fc" />
-</a>
+<img width="1000" height="525" alt="mayven-village" src="https://github.com/user-attachments/assets/7f9ccc1f-e41b-493a-b3dc-046ed0729db1" />
 
 **Design engineer, maker of things.** Previously Vercel ▲
 
