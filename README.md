@@ -1,32 +1,11 @@
-hiiiii i’m maya 🌙✨
+<a href="https://mayven.computer">
+  <img width="2400" height="1260" alt="Mayven's little internet village" src="https://github.com/user-attachments/assets/038b346f-2369-49c7-bdf4-c523556047fc" />
+</a>
 
-a british-filipina from the UK 🇬🇧🇵🇭
+**Design engineer, maker of things.** Previously Vercel ▲
 
-▲ community engineer @ [vercel](https://vercel.com) | prev. senior frontend / design engineer @ [ChaseLabs](https://meetchase.ai) ~ formerly [Outverse](https://outverse.com), [HiPeople](https://hipeople.io) & [Siemens](https://siemens.com)
+British-Filipina based in the UK. I love creating things that feel useful, delightful and human-considered.
 
-microsoft paint artiste 🎨 → turned pre-teen piczo website builder 💅 → turned product design engineering graduate 👩🏻‍🎓 → turned rail engineer 👷🏻‍♀️ → turned person curious about code during lockdown 👀 → turned frontend engineer 👩🏻‍💻
+[My little corner of the internet](https://mayven.computer) 
 
-☁️ [personal site & blog](https://mayven.computer)
-
-projects:
-
-[veopia](https://veopia.net) - a digital neighbourhood where you can discover cool humans
-
-[radical](https://mayven.xyz/radical) - a visual calendar app where you can see your time in new ways
-
-[orbits - the personal network visualiser](https://orbits.so) - a second brain for who you know and who you meet
-
-[adhd directory - medication stock checker + pharmacy finder](https://adhd.directory)
-
-[whatweights - barbell weight calculator](https://whatweights.xyz)
-
-![TS](https://img.shields.io/badge/TypeScript-8d90e2?style=for-the-badge&logo=typescript&logoColor=f3c6f2)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-bd98e0?style=for-the-badge&logo=tailwind-css&logoColor=dfe2fb)
-![Svelte](https://img.shields.io/badge/Svelte-8d90e2?style=for-the-badge&logo=svelte&logoColor=f3c6f2)
-
-
-💌 hey@mayven.computer
-
-[![image](https://img.shields.io/badge/X-bd98e0?style=for-the-badge&logo=x&logoColor=f3c6f2)](https://x.com/mayvencraft)
-[![image](https://img.shields.io/badge/LinkedIn-8d90e2?style=for-the-badge&logo=linkedin&logoColor=dfe2fb)](https://linkedin.com/in/mayariaa)
-
+Currently open to joining a new team. [Curious about working together?](https://cal.com/mayven/hiring-maya)
