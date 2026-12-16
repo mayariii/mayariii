@@ -1,6 +1,4 @@
-<a href="https://mayven.computer">
-  <img width="100%" alt="Mayven's little internet village" src="./village-banner.gif" />
-</a>
+<img width="1870" height="525" alt="village-banner" src="https://github.com/user-attachments/assets/542057a9-0739-472d-9805-ba3bd718ec28" />
 
 ⋆˚
 
